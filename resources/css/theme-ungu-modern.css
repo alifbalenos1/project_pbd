@@ -1,0 +1,70 @@
+:root{
+  --tm-primary: #7c3aed;
+  --tm-primary-600: #6d28d9;
+  --tm-accent:  #a78bfa;
+  --tm-bg:      #f6f5fb;
+  --tm-surface: #ffffff;
+  --tm-sidebar: #1f1147;
+  --tm-text:    #0f172a;
+  --tm-muted:   #6b7280;
+  --tm-success: #10b981;
+  --tm-danger:  #ef4444;
+  --tm-table-hover: #f3edff;
+}
+
+/* Page background */
+body {
+  background: linear-gradient(135deg, #ece7ff 0%, #f8f7ff 100%) !important;
+  color: var(--tm-text);
+  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  min-height: 100vh;
+}
+
+/* Make the main content area look like a card */
+main {
+  background: var(--tm-surface);
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 20px;
+  box-shadow: 0 6px 20px rgba(16,24,40,0.06);
+}
+
+/* Navbar override (so you don't need to edit Blade) */
+.navbar.bg-dark,
+.navbar.bg-dark.sticky-top {
+  background: linear-gradient(90deg, var(--tm-primary), var(--tm-primary-600)) !important;
+  color: #fff !important;
+}
+
+/* Sidebar */
+.sidebar {
+  background: linear-gradient(180deg, var(--tm-sidebar), #2b1558) !important;
+  color: #e9dfff !important;
+}
+.sidebar .nav-link { color: #e9dfff !important; }
+.sidebar .nav-link.active { background: rgba(255,255,255,0.08) !important; color: #fff !important; }
+
+/* Table head & hover */
+.table thead {
+  background-color: rgba(124,58,237,0.06);
+  border-bottom: none;
+}
+.table tbody tr:hover { background-color: var(--tm-table-hover); }
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--tm-primary) !important;
+  border-color: var(--tm-primary-600) !important;
+  color: #fff;
+}
+.btn-primary:hover { background-color: var(--tm-primary-600) !important; }
+
+/* Inputs focus */
+.form-control:focus {
+  border-color: var(--tm-primary) !important;
+  box-shadow: 0 0 0 0.15rem rgba(167,139,250,0.18);
+}
+
+/* Small utilities */
+.text-muted { color: var(--tm-muted) !important; }
+.card { border-radius: 12px; border: none; box-shadow: 0 6px 20px rgba(16,24,40,0.04); }
